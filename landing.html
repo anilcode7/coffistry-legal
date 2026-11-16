@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5efe6">
+  <meta name="description" content="Coffistry ile kahveleri keşfet, denediklerini puanla ve sana uygun tatları bul. Ücretsiz indir.">
+  <title>Coffistry — Bir sonraki favori kahveni bul</title>
+  <style>
+    :root{--ink:#2c1b15;--muted:#765f53;--cream:#f5efe6;--paper:#fffdf9;--coffee:#6f432e;--gold:#bf8e58;--line:#e6d7c7}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}.brand{display:flex;align-items:center;gap:11px;font-weight:750;letter-spacing:-.03em;font-size:20px}.brand img{width:42px;height:42px;border-radius:13px;box-shadow:0 4px 14px #3f201d22}.nav a{font-size:14px;text-decoration:none;color:var(--muted);font-weight:650}
+    .hero{position:relative;overflow:hidden;display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:24px;min-height:580px;padding:48px 7%;border:1px solid #e7d8c7;border-radius:34px;background:radial-gradient(ellipse at 85% 20%,#efd5b7 0,transparent 34%),linear-gradient(135deg,#fffaf3,#edddc9);box-shadow:0 24px 70px #563a2512}
+    .eyebrow{margin:0 0 17px;color:var(--coffee);font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.hero h1{max-width:610px;margin:0;font-size:clamp(42px,6vw,72px);line-height:.99;letter-spacing:-.065em}.hero-copy{max-width:490px;margin:23px 0 0;color:#665248;font-size:19px}.actions{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin-top:30px}.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 23px;border-radius:16px;background:#38221b;color:#fff;text-decoration:none;font-weight:750;box-shadow:0 9px 24px #38221b30;transition:transform .18s ease,box-shadow .18s ease}.button:hover{transform:translateY(-2px);box-shadow:0 13px 27px #38221b3c}.button svg{width:19px;height:19px}.free{color:#735e51;font-size:13px}.hero-art{position:relative;display:flex;justify-content:center;align-items:center;min-height:450px}.halo{position:absolute;width:min(390px,85%);aspect-ratio:1;border-radius:50%;background:linear-gradient(145deg,#d5a269,#efd1ad);box-shadow:inset -16px -18px 40px #90542620}.phone{position:relative;width:min(255px,66%);padding:9px;border:5px solid #241a18;border-radius:40px;background:#171212;box-shadow:0 30px 60px #321d1c42;transform:rotate(4deg)}.phone img{display:block;width:100%;border-radius:29px}.bean{position:absolute;z-index:2;width:48px;height:22px;border-radius:50%;background:linear-gradient(90deg,#482519,#9a5e36,#3e2017);transform:rotate(-32deg);box-shadow:0 6px 14px #47281950}.bean.one{top:16%;right:8%}.bean.two{bottom:17%;left:7%;transform:rotate(24deg) scale(.75)}
+    .proof{display:flex;align-items:center;justify-content:center;gap:12px;padding:24px 10px;color:#765f53;font-size:14px;text-align:center}.proof strong{color:var(--ink)}.proof .dot{width:4px;height:4px;border-radius:100%;background:#b78b65}
+    .section{padding:74px 0}.section-head{max-width:660px;margin:0 auto 32px;text-align:center}.section-head h2{margin:0;font-size:clamp(30px,4vw,46px);line-height:1.08;letter-spacing:-.05em}.section-head p{margin:13px 0 0;color:var(--muted);font-size:17px}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{padding:25px;border:1px solid var(--line);border-radius:22px;background:var(--paper)}.feature .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#eee0ce;color:#775039;font-size:13px;font-weight:800}.feature h3{margin:18px 0 7px;font-size:20px;letter-spacing:-.025em}.feature p{margin:0;color:var(--muted);font-size:15px}
+    .showcase{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;margin-top:45px;padding:35px;border-radius:30px;background:#39251d;color:#fff}.showcase-copy .eyebrow{color:#e2bd91}.showcase-copy h2{margin:0;font-size:clamp(28px,4vw,42px);line-height:1.07;letter-spacing:-.05em}.showcase-copy p{max-width:480px;color:#e6d7ca}.screens{display:flex;justify-content:center;gap:14px;align-items:center}.screens img{width:min(35%,190px);height:auto;border:4px solid #191311;border-radius:25px;box-shadow:0 18px 45px #100b093d}.screens img:last-child{transform:translateY(28px)}
+    .closing{padding:70px 20px 82px;text-align:center;background:radial-gradient(ellipse at 50% 130%,#ddc1a1 0,transparent 58%)}.closing h2{max-width:680px;margin:0 auto;font-size:clamp(33px,5vw,54px);line-height:1.03;letter-spacing:-.06em}.closing p{margin:14px auto 0;color:var(--muted)}.closing .actions{justify-content:center}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0 30px;border-top:1px solid var(--line);color:#816d60;font-size:13px}.foot a{color:#68442f}
+    @media(max-width:760px){.wrap{width:min(100% - 28px,560px)}.nav{padding:15px 0}.hero{grid-template-columns:1fr;gap:0;padding:39px 25px 20px;min-height:unset;border-radius:26px}.hero h1{font-size:clamp(44px,13vw,66px)}.hero-copy{font-size:17px}.hero-art{min-height:340px;margin-top:6px}.halo{width:275px}.phone{width:195px;border-radius:33px}.phone img{border-radius:23px}.proof{font-size:12px;gap:8px;flex-wrap:wrap}.section{padding:53px 0}.features{grid-template-columns:1fr;gap:11px}.feature{padding:21px}.feature .num{float:left;margin:0 12px 22px 0}.feature h3{margin:2px 0 5px}.showcase{grid-template-columns:1fr;gap:10px;padding:27px 22px 46px;border-radius:25px}.screens img{width:37%;max-width:160px}.closing{padding:57px 12px 65px}.foot{justify-content:center;text-align:center}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#top" aria-label="Coffistry ana sayfa"><img src="app-icon.png" alt=""><span>Coffistry</span></a>
+    <a href="#ozellikler">Nasıl çalışır?</a>
+  </header>
+  <main id="top">
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">Kahveni keşfet · Tadını hatırla</p>
+        <h1 id="hero-title">Bir sonraki favori kahveni bul.</h1>
+        <p class="hero-copy">Kahveleri tat notalarına göre keşfet. Denediklerini puanla, not al ve damak zevkine yakın seçenekleri bul.</p>
+        <div class="actions"><a class="button" href="https://apps.apple.com/tr/app/coffistry/id6829729897" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.7c.03 3.16 2.77 4.21 2.8 4.22-.02.08-.44 1.52-1.45 3.02-.87 1.29-1.77 2.58-3.19 2.61-1.4.03-1.85-.84-3.45-.84-1.6 0-2.1.81-3.43.87-1.37.05-2.42-1.4-3.3-2.69C2.55 16.83 1.17 11.8 3.03 8.1c.92-1.84 2.57-3 4.35-3.03 1.36-.02 2.64.92 3.48.92.84 0 2.4-1.14 4.04-.97.69.03 2.63.28 3.88 2.12-.1.06-2.32 1.36-2.4 5.56ZM13.7 3.3A5.45 5.45 0 0 1 17.16.5a5.35 5.35 0 0 1-1.22 3.92 4.55 4.55 0 0 1-3.47 1.64 4.98 4.98 0 0 1 1.23-2.76Z"/></svg> App Store’dan indir</a><span class="free">Ücretsiz · iPhone için</span></div>
+      </div>
+      <div class="hero-art" aria-label="Coffistry uygulamasından kahve keşif ekranı">
+        <div class="halo"></div><span class="bean one" aria-hidden="true"></span><span class="bean two" aria-hidden="true"></span>
+        <div class="phone"><img src="discover.png" alt="Coffistry’de kahve keşif ekranı"></div>
+      </div>
+    </section>
+    <div class="wrap proof"><strong>Kendi kahve günlüğün</strong><span class="dot"></span><span>Lezzet notalarına göre keşif</span><span class="dot"></span><span>Cihazında saklanan tadım kayıtları</span></div>
+    <section class="wrap section" id="ozellikler">
+      <div class="section-head"><p class="eyebrow">Her fincanda yeni bir keşif</p><h2>Kahve deneyimini kendine göre kaydet.</h2><p>Yeni kahveleri bul, denediklerini hatırla; zamanla damak zevkini tanı.</p></div>
+      <div class="features">
+        <article class="feature"><span class="num">01</span><h3>Kahveleri keşfet</h3><p>Marka ve tat notalarına göre katalogda dolaş; sana hitap eden aromaları bul.</p></article>
+        <article class="feature"><span class="num">02</span><h3>Tadım günlüğü tut</h3><p>İçtiğin kahvelere puan ver, favorilerine ekle ve bir sonraki fincan için notlarını sakla.</p></article>
+        <article class="feature"><span class="num">03</span><h3>Sana uygun öneriler</h3><p>Asistan, yazdığın aroma tercihlerini katalogdaki kahve notalarıyla eşleştirerek seçenekler sunar.</p></article>
+      </div>
+      <div class="showcase">
+        <div class="showcase-copy"><p class="eyebrow">Damak zevkinin izinde</p><h2>“Fındıklı ve yumuşak” mı? Aradığın tada yaklaş.</h2><p>Sevdiğin aromaları yaz. Coffistry, kahve kataloğundaki tat notalarını tercihlerinle eşleştirip uygun seçenekleri gösterir. Öneriler cihazında hazırlanır; tadım kayıtların cihazında kalır.</p></div>
+        <div class="screens"><img src="assistant.png" alt="Coffistry Kahve Asistanı önerileri"><img src="profile.png" alt="Coffistry kahve profil ekranı"></div>
+      </div>
+    </section>
+    <section class="closing"><h2>Her fincanı hatırla. Yeni favorini keşfet.</h2><p>Coffistry’yi ücretsiz indir ve kendi kahve günlüğünü oluşturmaya başla.</p><div class="actions"><a class="button" href="https://apps.apple.com/tr/app/coffistry/id6829729897" target="_blank" rel="noopener noreferrer">App Store’dan indir</a></div></section>
+  </main>
+  <footer class="wrap foot"><span>© 2026 Coffistry · Bağımsız kahve günlüğü</span><span><a href="mailto:coffistryapp@gmail.com">Destek</a> · <a href="https://anilcode7.github.io/coffistry-legal/#gizlilik" target="_blank" rel="noopener noreferrer">Gizlilik</a></span></footer>
+</body>
+</html>
